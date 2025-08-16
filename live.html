@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Stream - SD Iraqi TV</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white">
+  <!-- Header -->
+  <header class="bg-slate-800/80 backdrop-blur supports-backdrop-blur sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+      <a href="index.html" class="text-xl font-bold">SD Iraqi TV</a>
+      <nav class="space-x-6 text-sm">
+        <a href="index.html" class="hover:text-violet-400">Home</a>
+        <a href="live.html" class="hover:text-violet-400">Live Stream</a>
+        <a href="blog.html" class="hover:text-violet-400">Blog</a>
+        <a href="about.html" class="hover:text-violet-400">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 py-12 grid lg:grid-cols-3 gap-8">
+    <div class="lg:col-span-2 space-y-6">
+      <div class="aspect-video bg-slate-800 flex items-center justify-center rounded">Stream is Offline</div>
+      <div class="bg-slate-800 p-6 rounded-lg">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="font-semibold">Morning Show - Live</h2>
+          <p class="text-sm text-slate-400">👀 1,237 &nbsp; 💬 892</p>
+        </div>
+        <p class="text-sm text-slate-400">Join today's discussion on digital broadcasting.</p>
+        <button class="mt-4 bg-violet-600 hover:bg-violet-500 px-4 py-2 rounded">Pause</button>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-lg">
+        <h3 class="font-semibold mb-2">About This Stream</h3>
+        <ul class="text-sm text-slate-400 space-y-1">
+          <li><span class="text-white">Host:</span> Alex Johnson</li>
+          <li><span class="text-white">Stream Quality:</span> Full HD 1080p with High-Definition Audio</li>
+          <li><span class="text-white">Also Streaming On:</span> Facebook & YouTube</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="bg-slate-800 p-6 rounded-lg flex flex-col">
+      <h3 class="font-semibold mb-4">Live Chat</h3>
+      <div class="flex-1 overflow-y-auto space-y-4 mb-4" id="chat-box">
+        <p class="text-sm"><span class="text-violet-400">Alex_Jonson (HOST):</span> Welcome everyone to today's live stream!</p>
+        <p class="text-sm"><span class="text-violet-400">MusicLover92:</span> Great audio quality today!</p>
+        <p class="text-sm"><span class="text-violet-400">TechFan:</span> Excited for the show!</p>
+      </div>
+      <input type="text" placeholder="Type a message..." class="bg-slate-700 rounded p-2 text-sm" />
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 py-16 mt-20">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 px-4">
+      <div>
+        <h3 class="font-bold mb-4">SD Iraqi TV</h3>
+        <p class="text-slate-400 text-sm mb-4">The official home of SD Iraqi TV. Experience premium audio &amp; video streaming, daily blog posts, and community engagement.</p>
+        <p class="text-xs text-slate-600">© 2025 SD Iraqi TV. All rights reserved.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Quick Links</h4>
+        <ul class="space-y-1 text-slate-400 text-sm">
+          <li><a href="live.html" class="hover:text-violet-400">Live Stream</a></li>
+          <li><a href="blog.html" class="hover:text-violet-400">Blog</a></li>
+          <li><a href="about.html" class="hover:text-violet-400">About</a></li>
+          <li><a href="#" class="hover:text-violet-400">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Features</h4>
+        <ul class="space-y-1 text-slate-400 text-sm">
+          <li>Live Audio &amp; Video Streaming</li>
+          <li>Daily Blog Posts</li>
+          <li>Mobile App Integration</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Get Our App</h4>
+        <p class="text-slate-400 text-sm mb-4">Download our mobile app for the best viewing experience and exclusive content.</p>
+        <div class="flex space-x-3">
+          <span class="bg-slate-700 px-4 py-2 rounded text-sm">IOS &amp; Android</span>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 text-center text-xs text-slate-600">Privacy Policy • Terms of Service • Cookie Policy</div>
+  </footer>
+</body>
+</html>
